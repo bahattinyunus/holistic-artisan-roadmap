@@ -4,9 +4,6 @@
 
 # 🌐 Bütünsel Zanaatkar Rehberi (Holistic Artisan Roadmap)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > **"Gelişim = (Zihinsel Disiplin x Saha Pratiği)^Karakter Derinliği"**
 
 Bu depo; teorik bilginin pratikle, zihinsel disiplinin mühendislikle ve vizyonun sahadaki terle birleştiği bir **üst-gelişim manifestosudur**. Modern çağın en büyük yanılgısı, "kişisel gelişim" ile "kariyer gelişimini" birbirinden ayrı kutulara hapsetmektir. Oysa bir zanaatkar için; **kendini inşa etmek, dünyayı inşa etmenin ön koşuludur.**
